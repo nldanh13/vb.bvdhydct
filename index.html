@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Điền và xuất văn bản hành chính DOCX trực tiếp trên trình duyệt.">
+  <title>Biểu mẫu văn bản hành chính</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>BIỂU MẪU VĂN BẢN HÀNH CHÍNH</h1>
+      <p>Điền theo từng trường, kiểm tra thể thức và xuất DOCX trực tiếp trên trình duyệt.</p>
+    </div>
+    <div class="status"><span class="dot"></span> Không gửi dữ liệu lên máy chủ</div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-title-row">
+        <label class="label" for="templateSearch">Chọn biểu mẫu</label>
+        <span id="templateCount" class="template-count">0 mẫu</span>
+      </div>
+      <input id="templateSearch" class="template-search" type="search" placeholder="Tìm tên biểu mẫu..." autocomplete="off">
+      <nav id="templateNav" class="template-nav" aria-label="Danh sách biểu mẫu"></nav>
+      <div id="typeHelp" class="type-help"></div>
+
+      <div class="sidebar-actions">
+        <button id="validateBtn" class="btn secondary" type="button">Kiểm tra thể thức</button>
+        <button id="exportBtn" class="btn primary" type="button">Xuất file DOCX</button>
+      </div>
+
+      <div class="mini-actions">
+        <button id="saveJsonBtn" class="link-btn" type="button">Tải bản nháp JSON</button>
+        <label class="link-btn file-label">Mở bản nháp JSON<input id="loadJsonInput" type="file" accept="application/json,.json"></label>
+        <button id="resetBtn" class="link-btn danger" type="button">Xóa bản nháp loại này</button>
+      </div>
+
+      <div class="rule-box">
+        <strong>Định dạng được khóa tự động</strong>
+        <span>A4; lề trên 20 mm, dưới 20 mm, trái 30 mm, phải 15 mm; Times New Roman; nội dung cỡ 13; căn đều; thụt 1,27 cm; cách đoạn 6 pt.</span>
+      </div>
+    </aside>
+
+    <section class="form-panel">
+      <div class="panel-heading">
+        <div>
+          <h2 id="formTitle"></h2>
+          <p id="draftState">Tự động lưu bản nháp trên trình duyệt này.</p>
+        </div>
+        <button id="collapsePreviewBtn" class="icon-btn" type="button">Ẩn hoặc hiện xem trước</button>
+      </div>
+      <div id="issues" class="issues hidden"></div>
+      <form id="documentForm" autocomplete="off"></form>
+    </section>
+
+    <section id="previewPanel" class="preview-panel">
+      <div class="preview-toolbar">
+        <strong>Xem trước bố cục</strong>
+        <span>File DOCX được tạo trực tiếp trên thiết bị</span>
+      </div>
+      <div class="paper-wrap"><article id="paper" class="paper"></article></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="./assets/app.bundle.js" defer></script>
+</body>
+</html>

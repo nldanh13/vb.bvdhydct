@@ -1,0 +1,17 @@
+{
+  "name": "web-bieu-mau-hanh-chinh-github-pages",
+  "version": "4.0.0",
+  "scripts": {
+    "build": "esbuild src/app.js --bundle --minify --outfile=assets/app.bundle.js",
+    "preview": "python3 -m http.server 8080",
+    "test": "node examples/generate-samples.mjs"
+  },
+  "license": "MIT",
+  "description": "Web biểu mẫu văn bản hành chính chạy thuần trình duyệt và GitHub Pages",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "docx": "^9.7.1",
+    "esbuild": "^0.25.6"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "type": "don_nghi_phep",
+  "data": {
+    "application_title": "ĐƠN XIN NGHỈ PHÉP NĂM",
+    "recipients": "Giám đốc Bệnh viện\nTrưởng phòng Tổ chức - Hành chính\nTrưởng Khoa Ngoại Chấn thương chỉnh hình - Thần kinh",
+    "applicant_name": "NGUYỄN VĂN A",
+    "job_title": "Điều dưỡng",
+    "work_unit": "Khoa Ngoại Chấn thương chỉnh hình - Thần kinh",
+    "phone": "0900000000",
+    "leave_year": "2026",
+    "period_mode": "Từ ngày đến ngày",
+    "leave_days": "2",
+    "leave_from": "2026-07-20",
+    "leave_to": "2026-07-21",
+    "leave_session": "Cả ngày",
+    "reason": "Nghỉ phép năm",
+    "handover_person": "",
+    "place": "Cần Thơ",
+    "date": "2026-07-15",
+    "applicant_signature_note": "(Ký và ghi rõ họ tên)",
+    "commitment_text": "Tôi xin hứa bàn giao lại công việc và tài liệu mà bản thân phụ trách cho người tiếp nhận. Sau khi kết thúc thời gian nghỉ, tôi sẽ tiếp tục trở lại công tác và chấp hành mọi sự phân công của Trưởng đơn vị/Giám đốc.",
+    "request_text": "Rất mong Giám đốc Bệnh viện/Phòng Tổ chức - Hành chính/Trưởng đơn vị giải quyết cho tôi theo nguyện vọng trên.",
+    "thanks_text": "Tôi xin chân thành cảm ơn./.",
+    "approval_summary": "4 người ký: Giám đốc - Phòng TCHC - Trưởng đơn vị - Người làm đơn"
+  }
+}
